@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: 87f99893b255fb5ae9125373ea2a612e
-  docVersion: 10.97.1
-  speakeasyVersion: 1.813.0
-  generationVersion: 2.969.4
-  releaseVersion: 0.64.0
-  configChecksum: 0ff4c56d0185009c243713a2d46788dc
+  docChecksum: f5348fe6cabea7bc53d9762a4a367d18
+  docVersion: 10.103.1
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.65.0
+  configChecksum: b64d046745317e040e2d3a78dfd039f6
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 3b63a207-5cd2-4064-b62b-991277396974
-  pristine_commit_hash: 1cbed4635254e8f441d41290a7d029d248a15386
-  pristine_tree_hash: 2c2770b11b745ab23299c96d51c6d0b4fbbd52fe
+  generation_id: 137c2b5c-35bd-458d-a862-c39382c0e080
+  pristine_commit_hash: 98bb1944fe9fc1f3ef11bc8a45ec4b20c580a44a
+  pristine_tree_hash: 9909ab678acb765f035191cadf0bf64213cb63cb
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:83d85e28aef1e603ec32e113977a4b53024f8df6
-    pristine_git_object: 52b30ea65fbe15cca8b732d988eae57cd44dfbfd
+    last_write_checksum: sha1:d43f1b17195b8b66e610a90c89288efd541e0ae0
+    pristine_git_object: 30157dac4cedfa9457c7d7b436645a2dd217e65c
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -1306,12 +1306,12 @@ trackedFiles:
     pristine_git_object: 55ef1fa47b742c6fb5e387f0d3ddf05885c0602e
   docs/models/components/connectorsetting.md:
     id: 1f6fee6b6e62
-    last_write_checksum: sha1:010bae79194770faaccf2b082e5a9d6c03019c41
-    pristine_git_object: 36bbe9213733da93cc69562f415f0beee44dacd5
+    last_write_checksum: sha1:6a7dac6246be8c038c3b669881a81596b3f920ed
+    pristine_git_object: c6540b9301d544cdf1387be65ac0b28192f49fba
   docs/models/components/connectorsettingtype.md:
     id: 7d80f7e253ce
-    last_write_checksum: sha1:a7a41ffa4b4a0ba11fd1fa4b0eea8d3387b79fd5
-    pristine_git_object: fa61e90deba6cac7f692c684bb5b3b2c9eb3540a
+    last_write_checksum: sha1:f312d427b5f9447cb35440f374f9bb3e4deeadcb
+    pristine_git_object: e3c125832e1d2ef5395516b8e32c742208449cd0
   docs/models/components/connectorsfilter.md:
     id: 40da20775fde
     last_write_checksum: sha1:a6d92b87ba20bffff4d71da9f9292be05c5d7383
@@ -3646,12 +3646,16 @@ trackedFiles:
     pristine_git_object: ec630b818c54312437d6d177bcdaf6d9351b7ef5
   docs/models/components/ledgeraccountsfilter.md:
     id: 7635e5c3f5a0
-    last_write_checksum: sha1:fc1f30135bc3183df7506964d2be143ad6150e87
-    pristine_git_object: d88dd7c0712357b045a0eddba78b0f2032dd7a40
+    last_write_checksum: sha1:09f3ba90681c6889030971abc1e1f844964e1d04
+    pristine_git_object: 7b789c07feedb1dde737bcb4fd85838e4f55e294
   docs/models/components/ledgeraccountsfilterstatus.md:
     id: 315b610a4ad8
     last_write_checksum: sha1:f43ae21f922c90b4da60836ef1b715218dd9e132
     pristine_git_object: 0095e74004692ca0f30efbc8ff611ba74027abea
+  docs/models/components/ledgeraccountsfiltertype.md:
+    id: 6d0525de123f
+    last_write_checksum: sha1:76753e665434c5aa584c841df02010c4fe8012df
+    pristine_git_object: 0ecc416f4785f4a3ab263623206e59e0c219a7b5
   docs/models/components/ledgeraccountssort.md:
     id: ea7491279bca
     last_write_checksum: sha1:8c7ea89efe6b2e465bb13f4c35e335e599a01d93
@@ -5106,8 +5110,8 @@ trackedFiles:
     pristine_git_object: 63d6c7bd5b09632ba369b3acb489cb27d0d5e6c5
   docs/models/components/webhookeventtype.md:
     id: b979b3765280
-    last_write_checksum: sha1:ef4b319f1f2201711442736b45acaac166f448dc
-    pristine_git_object: f05cf9d1e487d11f507e3d97f168886bea5c31ec
+    last_write_checksum: sha1:ec141ee12e7b00cdc02e05bf73393764f8cc9ee1
+    pristine_git_object: 660d58fa061dd13b98b1b586184373ed0adc96df
   docs/models/components/webhooksubscription.md:
     id: c88220e1de92
     last_write_checksum: sha1:f97c5293a19bc0cd1813595728fe11b7472eafdd
@@ -10882,8 +10886,8 @@ trackedFiles:
     pristine_git_object: e0e1c5272df9e583522c9d55e5dbd6c9e1d497e6
   models/components/connectorsetting.go:
     id: c2ccb3deee9a
-    last_write_checksum: sha1:61dd51ce5c13a992b81f384c487666a8e3d86f33
-    pristine_git_object: d3067dc217cf05cf7bb12f51704de14ab841284c
+    last_write_checksum: sha1:4e1099cbf13730620d2ef87427c043049b9e2c34
+    pristine_git_object: 4e3339279290e93528f976fb6b62efb0855f2e1c
   models/components/connectorsfilter.go:
     id: 0282924024ca
     last_write_checksum: sha1:646d6c44a2fdd140ebf948a8258f9b45aa5b52ce
@@ -12578,8 +12582,8 @@ trackedFiles:
     pristine_git_object: ff27af90e1e71cd7ec303270cc3367fc71a4c8bb
   models/components/ledgeraccountsfilter.go:
     id: 5bea72cb3487
-    last_write_checksum: sha1:3293dfba272a455e9e4ff8122cf42c476e8b5ed4
-    pristine_git_object: e2d64ec2063eb894601bc45d162ab89333c403c5
+    last_write_checksum: sha1:d45a4614a4dc6bb27da15a09fc7330f49dd76a47
+    pristine_git_object: 41dbeb92400dbab72a4d31f3b6395ab77c1eb4a1
   models/components/ledgeraccountssort.go:
     id: 3a3d582323ec
     last_write_checksum: sha1:53d37818d5ca26813ecd31a32b877b1418defc71
@@ -13438,8 +13442,8 @@ trackedFiles:
     pristine_git_object: 3b7054b709607e06e8b16ba9bfb790acb68eee31
   models/components/webhookeventtype.go:
     id: eb6328fbc2b7
-    last_write_checksum: sha1:b904425882b12a7753ef5ff7973586ef969d73f5
-    pristine_git_object: 25559cba95db84d31daf5216692ac36062339e5d
+    last_write_checksum: sha1:f7da540cc686ccde723a98c4a7f1726cd9860eab
+    pristine_git_object: f8ef5aa98f9f16441afcebbf163a7afd04c322fb
   models/components/webhooksubscription.go:
     id: 08bb704a2412
     last_write_checksum: sha1:337fa67dd6314fd7ac61a2c2fb36b666b6654af3
@@ -33604,6 +33608,7 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: "## Go SDK Changes:\n* `Apideck.Connector.Connectors.List()`:  `response.Data[].Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Connector.Connectors.Get()`:  `response.Data.Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Accounting.LedgerAccounts.List()`: \n  *  `request.Request.Filter` **Changed**\n* `Apideck.Webhook.Webhooks.List()`:  `response.Data[].Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Create()`: \n  *  `request.CreateWebhookRequest.Events[]` **Changed**\n  *  `response.Data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Get()`:  `response.Data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Update()`: \n  *  `request.UpdateWebhookRequest.Events[]` **Changed**\n  *  `response.Data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Delete()`:  `response.Data.Events[]` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
