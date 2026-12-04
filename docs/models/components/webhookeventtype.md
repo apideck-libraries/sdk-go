@@ -166,3 +166,12 @@ custom := components.WebhookEventType("custom_value")
 | `WebhookEventTypeAccountingRefundCreated`              | accounting.refund.created                              |
 | `WebhookEventTypeAccountingRefundUpdated`              | accounting.refund.updated                              |
 | `WebhookEventTypeAccountingRefundDeleted`              | accounting.refund.deleted                              |
+| `WebhookEventTypeAccountingJournalEntryCreated`        | accounting.journal_entry.created                       |
+| `WebhookEventTypeAccountingJournalEntryUpdated`        | accounting.journal_entry.updated                       |
+| `WebhookEventTypeAccountingJournalEntryDeleted`        | accounting.journal_entry.deleted                       |
+| `WebhookEventTypeAccountingEmployeeCreated`            | accounting.employee.created                            |
+| `WebhookEventTypeAccountingEmployeeUpdated`            | accounting.employee.updated                            |
+| `WebhookEventTypeAccountingEmployeeDeleted`            | accounting.employee.deleted                            |
+| `WebhookEventTypeAccountingSalesOrderCreated`          | accounting.sales_order.created                         |
+| `WebhookEventTypeAccountingSalesOrderUpdated`          | accounting.sales_order.updated                         |
+| `WebhookEventTypeAccountingSalesOrderDeleted`          | accounting.sales_order.deleted                         |

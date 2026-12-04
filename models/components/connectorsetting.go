@@ -7,6 +7,7 @@ import (
 	"fmt"
 )
 
+// ConnectorSettingType - The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
 type ConnectorSettingType string
 
 const (
@@ -24,6 +25,8 @@ const (
 	ConnectorSettingTypeTime           ConnectorSettingType = "time"
 	ConnectorSettingTypeNumber         ConnectorSettingType = "number"
 	ConnectorSettingTypePassword       ConnectorSettingType = "password"
+	ConnectorSettingTypeCopy           ConnectorSettingType = "copy"
+	ConnectorSettingTypeInfo           ConnectorSettingType = "info"
 )
 
 func (e ConnectorSettingType) ToPointer() *ConnectorSettingType {
@@ -47,6 +50,8 @@ func ConnectorSettingTypeValues() []ConnectorSettingType {
 		ConnectorSettingTypeTime,
 		ConnectorSettingTypeNumber,
 		ConnectorSettingTypePassword,
+		ConnectorSettingTypeCopy,
+		ConnectorSettingTypeInfo,
 	}
 }
 func (e *ConnectorSettingType) UnmarshalJSON(data []byte) error {
@@ -82,6 +87,10 @@ func (e *ConnectorSettingType) UnmarshalJSON(data []byte) error {
 	case "number":
 		fallthrough
 	case "password":
+		fallthrough
+	case "copy":
+		fallthrough
+	case "info":
 		*e = ConnectorSettingType(v)
 		return nil
 	default:
@@ -90,9 +99,10 @@ func (e *ConnectorSettingType) UnmarshalJSON(data []byte) error {
 }
 
 type ConnectorSetting struct {
-	ID    *string               `json:"id,omitempty"`
-	Label *string               `json:"label,omitempty"`
-	Type  *ConnectorSettingType `json:"type,omitempty"`
+	ID    *string `json:"id,omitempty"`
+	Label *string `json:"label,omitempty"`
+	// The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+	Type *ConnectorSettingType `json:"type,omitempty"`
 	// Whether a value is required for the connection to work. Required settings are always shown in Vault and cannot be hidden by an application.
 	Required *bool `json:"required,omitempty"`
 	// Whether a value is required before the connection can be authorized. These settings are always shown in Vault and cannot be hidden by an application.

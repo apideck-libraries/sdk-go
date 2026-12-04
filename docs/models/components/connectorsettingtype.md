@@ -1,5 +1,7 @@
 # ConnectorSettingType
 
+The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+
 ## Example Usage
 
 ```go
@@ -29,3 +31,5 @@ value := components.ConnectorSettingTypeText
 | `ConnectorSettingTypeTime`           | time                                 |
 | `ConnectorSettingTypeNumber`         | number                               |
 | `ConnectorSettingTypePassword`       | password                             |
+| `ConnectorSettingTypeCopy`           | copy                                 |
+| `ConnectorSettingTypeInfo`           | info                                 |
