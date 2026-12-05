@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: f5348fe6cabea7bc53d9762a4a367d18
-  docVersion: 10.103.1
+  docChecksum: 52445367d5cc6155ea510270567526f2
+  docVersion: 10.103.3
   speakeasyVersion: 1.813.4
   generationVersion: 2.969.7
-  releaseVersion: 0.65.0
-  configChecksum: b64d046745317e040e2d3a78dfd039f6
+  releaseVersion: 0.65.1
+  configChecksum: e3d8e531449fd14a2a2876c33b860a9d
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 137c2b5c-35bd-458d-a862-c39382c0e080
-  pristine_commit_hash: 98bb1944fe9fc1f3ef11bc8a45ec4b20c580a44a
-  pristine_tree_hash: 9909ab678acb765f035191cadf0bf64213cb63cb
+  generation_id: edbf4334-4d68-408c-b11b-1f6b57632f14
+  pristine_commit_hash: 256d8e46325a48ce9b6a9d65fb68f4c75b0f9c09
+  pristine_tree_hash: 05243cbbce8e0d6d0789f67cc1d905a91efb9130
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:d43f1b17195b8b66e610a90c89288efd541e0ae0
-    pristine_git_object: 30157dac4cedfa9457c7d7b436645a2dd217e65c
+    last_write_checksum: sha1:67806874539c14c34f6074e2abe611923cbdc2fa
+    pristine_git_object: 2ce53628b09faec58fcfac6a59b9a21b92458375
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -33608,7 +33608,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Apideck.Connector.Connectors.List()`:  `response.Data[].Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Connector.Connectors.Get()`:  `response.Data.Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Accounting.LedgerAccounts.List()`: \n  *  `request.Request.Filter` **Changed**\n* `Apideck.Webhook.Webhooks.List()`:  `response.Data[].Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Create()`: \n  *  `request.CreateWebhookRequest.Events[]` **Changed**\n  *  `response.Data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Get()`:  `response.Data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Update()`: \n  *  `request.UpdateWebhookRequest.Events[]` **Changed**\n  *  `response.Data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Delete()`:  `response.Data.Events[]` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
