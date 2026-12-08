@@ -1331,6 +1331,16 @@ s := sdkgo.New(
 )
 ```
 
+File upload operations use a separate server. In the US region, the upload server is `https://upload-us.apideck.com`. To upload files in the US region, set the `operations.WithServerURL` option:
+```go
+res, err := s.Accounting.Attachments.Upload(ctx, operations.AccountingAttachmentsUploadRequest{
+	ReferenceType: components.AttachmentReferenceTypeInvoice,
+	ReferenceID:   "123456",
+	ServiceID:     sdkgo.Pointer("salesforce"),
+	RequestBody:   example,
+}, operations.WithServerURL("https://upload-us.apideck.com"))
+```
+
 <!-- Start Custom HTTP Client [http-client] -->
 ## Custom HTTP Client
 
