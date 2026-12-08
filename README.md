@@ -1319,6 +1319,28 @@ func main() {
 ```
 <!-- End Server Selection [server] -->
 
+### Use the US region
+
+Apideck Unify is also available in the US region at `https://unify-us.apideck.com`. To send requests to the US region, set `WithServerURL` to this URL when you initialize the SDK client:
+```go
+s := sdkgo.New(
+	sdkgo.WithServerURL("https://unify-us.apideck.com"),
+	sdkgo.WithConsumerID("test-consumer"),
+	sdkgo.WithAppID("dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"),
+	sdkgo.WithSecurity(os.Getenv("APIDECK_API_KEY")),
+)
+```
+
+File upload operations use a separate server. In the US region, the upload server is `https://upload-us.apideck.com`. To upload files in the US region, set the `operations.WithServerURL` option:
+```go
+res, err := s.Accounting.Attachments.Upload(ctx, operations.AccountingAttachmentsUploadRequest{
+	ReferenceType: components.AttachmentReferenceTypeInvoice,
+	ReferenceID:   "123456",
+	ServiceID:     sdkgo.Pointer("salesforce"),
+	RequestBody:   example,
+}, operations.WithServerURL("https://upload-us.apideck.com"))
+```
+
 <!-- Start Custom HTTP Client [http-client] -->
 ## Custom HTTP Client
 
