@@ -5,21 +5,21 @@ package components
 // AccountingConnectionCompany - Represents a company/tenant/organization accessible through the current connection. Used for multi-company connectors where a single OAuth connection provides access to multiple companies.
 type AccountingConnectionCompany struct {
 	// Unique identifier for the company in the downstream system. Use this value in the x-apideck-company-id header to scope requests to this company.
-	ID string `json:"id"`
+	ID *string `json:"id,omitempty"`
 	// Display name of the company
-	Name string `json:"name"`
+	Name *string `json:"name,omitempty"`
 }
 
-func (a *AccountingConnectionCompany) GetID() string {
+func (a *AccountingConnectionCompany) GetID() *string {
 	if a == nil {
-		return ""
+		return nil
 	}
 	return a.ID
 }
 
-func (a *AccountingConnectionCompany) GetName() string {
+func (a *AccountingConnectionCompany) GetName() *string {
 	if a == nil {
-		return ""
+		return nil
 	}
 	return a.Name
 }

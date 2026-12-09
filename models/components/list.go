@@ -75,7 +75,7 @@ type List struct {
 	// The unique identifier of the List.
 	ID string `json:"id"`
 	// The name of the List.
-	Name string `json:"name"`
+	Name *string `json:"name,omitempty"`
 	// The description of the List.
 	Description *string `json:"description,omitempty"`
 	// Whether the List is static (a fixed set of records) or dynamic (a saved segment that is automatically kept up to date based on filter criteria).
@@ -130,9 +130,9 @@ func (l *List) GetID() string {
 	return l.ID
 }
 
-func (l *List) GetName() string {
+func (l *List) GetName() *string {
 	if l == nil {
-		return ""
+		return nil
 	}
 	return l.Name
 }

@@ -8,15 +8,15 @@ type Payroll struct {
 	// The unique identifier of the company.
 	CompanyID *string `json:"company_id,omitempty"`
 	// Whether or not the payroll has been successfully processed. Note that processed payrolls cannot be updated.
-	Processed *bool `json:"processed"`
+	Processed *bool `json:"processed,omitempty"`
 	// The date the payroll was processed.
 	ProcessedDate *string `json:"processed_date,omitempty"`
 	// The date on which employees will be paid for the payroll.
-	CheckDate *string `json:"check_date"`
+	CheckDate *string `json:"check_date,omitempty"`
 	// The start date, inclusive, of the pay period.
-	StartDate *string `json:"start_date"`
+	StartDate *string `json:"start_date,omitempty"`
 	// The end date, inclusive, of the pay period.
-	EndDate *string `json:"end_date"`
+	EndDate *string `json:"end_date,omitempty"`
 	// The overview of the payroll totals.
 	Totals *PayrollTotals `json:"totals,omitempty"`
 	// An array of compensations for the payroll.

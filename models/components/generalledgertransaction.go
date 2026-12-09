@@ -56,7 +56,7 @@ type GeneralLedgerTransaction struct {
 	// A unique identifier for an object.
 	ID *string `json:"id,omitempty"`
 	// The originating transaction type that produced this posting in the general ledger. Discriminates whether the entry came from an invoice, a bill, a payment, a manual journal, etc. This is the key field that distinguishes general-ledger-transactions from journal-entries (which only covers manually-captured entries). May be `null` when the upstream connector did not return an origin discriminator (e.g. Xero's single-record endpoint strips `SourceType` for every record; certain historical records also omit it). To recover a populated value, query the list endpoint.
-	SourceType *GeneralLedgerTransactionSourceType `json:"source_type"`
+	SourceType *GeneralLedgerTransactionSourceType `json:"source_type,omitempty"`
 	// Identifier of the originating document in the vendor system. For example, when source_type is 'invoice', this is the id of the invoice that produced this posting. Use this id together with source_type to fetch the source document via its dedicated unified resource.
 	SourceID *string `json:"source_id,omitempty"`
 	// The date on which the transaction was posted to the general ledger. This is the accounting date — it is what determines the period the transaction belongs to and can be earlier than the creation date for backdated postings.
@@ -72,7 +72,7 @@ type GeneralLedgerTransaction struct {
 	// Free-text description at the header level. Typically populated when the transaction originates from a manual journal — for system-generated postings (invoice, payment, etc.) the source document carries the descriptive text.
 	Memo *string `json:"memo,omitempty"`
 	// Lines of the transaction. Each line affects one ledger account with either a debit or a credit. The signed sum of net_amount across all lines must equal zero (double-entry invariant).
-	LineItems    []GeneralLedgerTransactionLineItem `json:"line_items"`
+	LineItems    []GeneralLedgerTransactionLineItem `json:"line_items,omitempty"`
 	CustomFields []CustomField                      `json:"custom_fields,omitempty"`
 	// The user who last updated the object.
 	UpdatedBy *string `json:"updated_by,omitempty"`
@@ -164,7 +164,7 @@ func (g *GeneralLedgerTransaction) GetMemo() *string {
 
 func (g *GeneralLedgerTransaction) GetLineItems() []GeneralLedgerTransactionLineItem {
 	if g == nil {
-		return []GeneralLedgerTransactionLineItem{}
+		return nil
 	}
 	return g.LineItems
 }

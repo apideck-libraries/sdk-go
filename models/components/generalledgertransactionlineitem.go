@@ -41,13 +41,13 @@ type GeneralLedgerTransactionLineItem struct {
 	// The amount posted to the ledger account, tax-exclusive. Debit entries are positive, credit entries are negative. In general-ledger views the tax component lives in its own dedicated line against a tax payable/receivable account, so net_amount is the canonical figure for reporting.
 	NetAmount *float64 `json:"net_amount,omitempty"`
 	// Side of the entry. Redundant with the sign of net_amount but exposed as an explicit flag for filtering convenience.
-	Type *GeneralLedgerTransactionLineItemType `json:"type"`
+	Type *GeneralLedgerTransactionLineItemType `json:"type,omitempty"`
 	// Tax embedded in the line. In GL views this is typically 0 or null because tax has its own dedicated line against a tax payable/receivable account. Exposed for completeness and for tax-inclusive setups.
 	TaxAmount *float64       `json:"tax_amount,omitempty"`
 	TaxRate   *LinkedTaxRate `json:"tax_rate,omitempty"`
 	// A list of linked tracking categories.
 	TrackingCategories []*LinkedTrackingCategory `json:"tracking_categories,omitempty"`
-	LedgerAccount      *LinkedLedgerAccount      `json:"ledger_account"`
+	LedgerAccount      *LinkedLedgerAccount      `json:"ledger_account,omitempty"`
 	// Line number of the resource
 	LineNumber *int64 `json:"line_number,omitempty"`
 }
