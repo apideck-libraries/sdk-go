@@ -491,6 +491,14 @@ func main() {
 * [Update](docs/sdks/taxrates/README.md#update) - Update Tax Rate
 * [Delete](docs/sdks/taxrates/README.md#delete) - Delete Tax Rate
 
+### [Accounting.TimeEntries](docs/sdks/timeentries/README.md)
+
+* [List](docs/sdks/timeentries/README.md#list) - List Time Entries
+* [Create](docs/sdks/timeentries/README.md#create) - Create Time Entry
+* [Get](docs/sdks/timeentries/README.md#get) - Get Time Entry
+* [Update](docs/sdks/timeentries/README.md#update) - Update Time Entry
+* [Delete](docs/sdks/timeentries/README.md#delete) - Delete Time Entry
+
 ### [Accounting.TrackingCategories](docs/sdks/trackingcategories/README.md)
 
 * [List](docs/sdks/trackingcategories/README.md#list) - List Tracking Categories

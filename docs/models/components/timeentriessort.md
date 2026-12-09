@@ -1,0 +1,9 @@
+# TimeEntriesSort
+
+
+## Fields
+
+| Field                                                                         | Type                                                                          | Required                                                                      | Description                                                                   | Example                                                                       |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `By`                                                                          | [*components.TimeEntriesSortBy](../../models/components/timeentriessortby.md) | :heavy_minus_sign:                                                            | The field on which to sort the Time Entries                                   | transaction_date                                                              |
+| `Direction`                                                                   | [*components.SortDirection](../../models/components/sortdirection.md)         | :heavy_minus_sign:                                                            | The direction in which to sort the results                                    |                                                                               |

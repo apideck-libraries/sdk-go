@@ -48,7 +48,7 @@ type EcommerceOrderLineItem struct {
 	Description *string      `json:"description,omitempty"`
 	Options     []OptionsObj `json:"options,omitempty"`
 	// The quantity of the product or variant associated with the line item.
-	Quantity *string `json:"quantity"`
+	Quantity *string `json:"quantity,omitempty"`
 	// The unit price of the product or variant associated with the line item.
 	UnitPrice *string `json:"unit_price,omitempty"`
 	// The tax rate applied to the product or variant associated with the line item.

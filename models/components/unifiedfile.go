@@ -26,7 +26,7 @@ type UnifiedFile struct {
 	// The third-party API ID of original entity
 	DownstreamID *string `json:"downstream_id,omitempty"`
 	// The name of the file
-	Name *string `json:"name"`
+	Name *string `json:"name,omitempty"`
 	// Optional description of the file
 	Description *string `json:"description,omitempty"`
 	// The type of resource. Could be file, folder or url

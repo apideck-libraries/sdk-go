@@ -5,4 +5,4 @@
 
 | Field                                                      | Type                                                       | Required                                                   | Description                                                |
 | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
-| `Reports`                                                  | [][components.Reports](../../models/components/reports.md) | :heavy_check_mark:                                         | N/A                                                        |
+| `Reports`                                                  | [][components.Reports](../../models/components/reports.md) | :heavy_minus_sign:                                         | N/A                                                        |

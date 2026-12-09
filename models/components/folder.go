@@ -13,7 +13,7 @@ type Folder struct {
 	// The third-party API ID of original entity
 	DownstreamID *string `json:"downstream_id,omitempty"`
 	// The name of the folder
-	Name string `json:"name"`
+	Name *string `json:"name,omitempty"`
 	// Optional description of the folder
 	Description *string `json:"description,omitempty"`
 	// The full path of the folder (includes the folder name)
@@ -24,7 +24,7 @@ type Folder struct {
 	Downloadable *bool  `json:"downloadable,omitempty"`
 	Owner        *Owner `json:"owner,omitempty"`
 	// The parent folders of the file, starting from the root
-	ParentFolders []LinkedFolder `json:"parent_folders"`
+	ParentFolders []LinkedFolder `json:"parent_folders,omitempty"`
 	// Whether the list of parent folder is complete. Some connectors only return the direct parent of a folder
 	ParentFoldersComplete *bool `json:"parent_folders_complete,omitempty"`
 	// When custom mappings are configured on the resource, the result is included here.
@@ -64,9 +64,9 @@ func (f *Folder) GetDownstreamID() *string {
 	return f.DownstreamID
 }
 
-func (f *Folder) GetName() string {
+func (f *Folder) GetName() *string {
 	if f == nil {
-		return ""
+		return nil
 	}
 	return f.Name
 }
@@ -108,7 +108,7 @@ func (f *Folder) GetOwner() *Owner {
 
 func (f *Folder) GetParentFolders() []LinkedFolder {
 	if f == nil {
-		return []LinkedFolder{}
+		return nil
 	}
 	return f.ParentFolders
 }

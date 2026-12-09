@@ -143,10 +143,10 @@ type Schedule struct {
 	// A unique identifier for an object.
 	ID string `json:"id"`
 	// The start date, inclusive, of the schedule period.
-	StartDate string `json:"start_date"`
+	StartDate *string `json:"start_date,omitempty"`
 	// The end date, inclusive, of the schedule period.
-	EndDate     string      `json:"end_date"`
-	WorkPattern WorkPattern `json:"work_pattern"`
+	EndDate     *string      `json:"end_date,omitempty"`
+	WorkPattern *WorkPattern `json:"work_pattern,omitempty"`
 }
 
 func (s *Schedule) GetID() string {
@@ -156,23 +156,23 @@ func (s *Schedule) GetID() string {
 	return s.ID
 }
 
-func (s *Schedule) GetStartDate() string {
+func (s *Schedule) GetStartDate() *string {
 	if s == nil {
-		return ""
+		return nil
 	}
 	return s.StartDate
 }
 
-func (s *Schedule) GetEndDate() string {
+func (s *Schedule) GetEndDate() *string {
 	if s == nil {
-		return ""
+		return nil
 	}
 	return s.EndDate
 }
 
-func (s *Schedule) GetWorkPattern() WorkPattern {
+func (s *Schedule) GetWorkPattern() *WorkPattern {
 	if s == nil {
-		return WorkPattern{}
+		return nil
 	}
 	return s.WorkPattern
 }

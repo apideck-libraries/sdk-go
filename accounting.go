@@ -51,6 +51,7 @@ type Accounting struct {
 	ExpenseCategories         *ExpenseCategories
 	PaymentMethods            *PaymentMethods
 	ExpenseReports            *ExpenseReports
+	TimeEntries               *TimeEntries
 
 	rootSDK          *Apideck
 	sdkConfiguration config.SDKConfiguration
@@ -105,5 +106,6 @@ func newAccounting(rootSDK *Apideck, sdkConfig config.SDKConfiguration, hooks *h
 		ExpenseCategories:         newExpenseCategories(rootSDK, sdkConfig, hooks),
 		PaymentMethods:            newPaymentMethods(rootSDK, sdkConfig, hooks),
 		ExpenseReports:            newExpenseReports(rootSDK, sdkConfig, hooks),
+		TimeEntries:               newTimeEntries(rootSDK, sdkConfig, hooks),
 	}
 }
