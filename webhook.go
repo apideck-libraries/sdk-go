@@ -8,8 +8,9 @@ import (
 )
 
 type Webhook struct {
-	Webhooks  *Webhooks
-	EventLogs *EventLogs
+	Webhooks         *Webhooks
+	WebhookConsumers *WebhookConsumers
+	EventLogs        *EventLogs
 
 	rootSDK          *Apideck
 	sdkConfiguration config.SDKConfiguration
@@ -22,6 +23,7 @@ func newWebhook(rootSDK *Apideck, sdkConfig config.SDKConfiguration, hooks *hook
 		sdkConfiguration: sdkConfig,
 		hooks:            hooks,
 		Webhooks:         newWebhooks(rootSDK, sdkConfig, hooks),
+		WebhookConsumers: newWebhookConsumers(rootSDK, sdkConfig, hooks),
 		EventLogs:        newEventLogs(rootSDK, sdkConfig, hooks),
 	}
 }

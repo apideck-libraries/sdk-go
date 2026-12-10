@@ -2,7 +2,7 @@
 
 package sdkgo
 
-// Generated from OpenAPI doc version 10.105.0 and generator version 2.969.7
+// Generated from OpenAPI doc version 10.107.0 and generator version 2.970.2
 
 import (
 	"context"
@@ -19,7 +19,12 @@ import (
 
 // ServerList contains the list of servers available to the SDK
 var ServerList = []string{
+	// EU
 	"https://unify.apideck.com",
+	// EU
+	"https://unify-eu.apideck.com",
+	// US
+	"https://unify-us.apideck.com",
 }
 
 // HTTPClient provides an interface for supplying the SDK with a custom HTTP client
@@ -155,12 +160,12 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *Apideck {
 	sdk := &Apideck{
-		SDKVersion: "0.67.0",
+		SDKVersion: "0.68.0",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 0.67.0 2.969.7 10.105.0 github.com/apideck-libraries/sdk-go",
-			SDKVersion:        "0.67.0",
-			GenVersion:        "2.969.7",
-			OpenAPIDocVersion: "10.105.0",
+			UserAgent:         "speakeasy-sdk/go 0.68.0 2.970.2 10.107.0 github.com/apideck-libraries/sdk-go",
+			SDKVersion:        "0.68.0",
+			GenVersion:        "2.970.2",
+			OpenAPIDocVersion: "10.107.0",
 			Globals:           globals.Globals{},
 			ServerList:        ServerList,
 		},

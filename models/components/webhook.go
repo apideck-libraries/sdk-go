@@ -58,6 +58,10 @@ type Webhook struct {
 	ExecuteBaseURL string `json:"execute_base_url"`
 	// The list of subscribed events for this webhook. [`*`] indicates that all events are enabled.
 	Events []WebhookEventType `json:"events"`
+	// Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+	ConsumerScope ConsumerScope `json:"consumer_scope"`
+	// Number of consumers linked to the webhook. Always 0 when `consumer_scope` is `all`.
+	ConsumerCount int64 `json:"consumer_count"`
 	// The date and time when the object was last updated.
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
 	// The date and time when the object was created.
@@ -129,6 +133,20 @@ func (w *Webhook) GetEvents() []WebhookEventType {
 		return []WebhookEventType{}
 	}
 	return w.Events
+}
+
+func (w *Webhook) GetConsumerScope() ConsumerScope {
+	if w == nil {
+		return ConsumerScope("")
+	}
+	return w.ConsumerScope
+}
+
+func (w *Webhook) GetConsumerCount() int64 {
+	if w == nil {
+		return 0
+	}
+	return w.ConsumerCount
 }
 
 func (w *Webhook) GetUpdatedAt() *time.Time {
