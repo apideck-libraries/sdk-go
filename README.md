@@ -881,6 +881,13 @@ func main() {
 
 * [List](docs/sdks/eventlogs/README.md#list) - List event logs
 
+### [Webhook.WebhookConsumers](docs/sdks/webhookconsumers/README.md)
+
+* [List](docs/sdks/webhookconsumers/README.md#list) - List webhook consumers
+* [Create](docs/sdks/webhookconsumers/README.md#create) - Add webhook consumers
+* [Get](docs/sdks/webhookconsumers/README.md#get) - Get webhook consumer
+* [Delete](docs/sdks/webhookconsumers/README.md#delete) - Remove webhook consumer
+
 ### [Webhook.Webhooks](docs/sdks/webhooks/README.md)
 
 * [List](docs/sdks/webhooks/README.md#list) - List webhook subscriptions
@@ -1218,9 +1225,18 @@ func main() {
 <!-- Start Server Selection [server] -->
 ## Server Selection
 
-### Override Server URL Per-Client
+### Select Server by Index
 
-The default server can be overridden globally using the `WithServerURL(serverURL string)` option when initializing the SDK client instance. For example:
+You can override the default server globally using the `WithServerIndex(serverIndex int)` option when initializing the SDK client instance. The selected server will then be used as the default on the operations that use it. This table lists the indexes associated with the available servers:
+
+| #   | Server                         | Description |
+| --- | ------------------------------ | ----------- |
+| 0   | `https://unify.apideck.com`    | EU          |
+| 1   | `https://unify-eu.apideck.com` | EU          |
+| 2   | `https://unify-us.apideck.com` | US          |
+
+#### Example
+
 ```go
 package main
 
@@ -1237,7 +1253,69 @@ func main() {
 	ctx := context.Background()
 
 	s := sdkgo.New(
-		sdkgo.WithServerURL("https://unify.apideck.com"),
+		sdkgo.WithServerIndex(0),
+		sdkgo.WithConsumerID("test-consumer"),
+		sdkgo.WithAppID("dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"),
+		sdkgo.WithSecurity(os.Getenv("APIDECK_API_KEY")),
+	)
+
+	res, err := s.Accounting.TaxRates.List(ctx, operations.AccountingTaxRatesAllRequest{
+		ServiceID: sdkgo.Pointer("salesforce"),
+		CompanyID: sdkgo.Pointer("12345"),
+		Filter: &components.TaxRatesFilter{
+			Assets:      sdkgo.Pointer(true),
+			Equity:      sdkgo.Pointer(true),
+			Expenses:    sdkgo.Pointer(true),
+			Liabilities: sdkgo.Pointer(true),
+			Revenue:     sdkgo.Pointer(true),
+		},
+		PassThrough: map[string]any{
+			"search": "San Francisco",
+		},
+		Fields: sdkgo.Pointer("id,updated_at"),
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	if res.GetTaxRatesResponse != nil {
+		for {
+			// handle items
+
+			res, err = res.Next()
+
+			if err != nil {
+				// handle error
+			}
+
+			if res == nil {
+				break
+			}
+		}
+	}
+}
+
+```
+
+### Override Server URL Per-Client
+
+The default server can also be overridden globally using the `WithServerURL(serverURL string)` option when initializing the SDK client instance. For example:
+```go
+package main
+
+import (
+	"context"
+	sdkgo "github.com/apideck-libraries/sdk-go"
+	"github.com/apideck-libraries/sdk-go/models/components"
+	"github.com/apideck-libraries/sdk-go/models/operations"
+	"log"
+	"os"
+)
+
+func main() {
+	ctx := context.Background()
+
+	s := sdkgo.New(
+		sdkgo.WithServerURL("https://unify-us.apideck.com"),
 		sdkgo.WithConsumerID("test-consumer"),
 		sdkgo.WithAppID("dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"),
 		sdkgo.WithSecurity(os.Getenv("APIDECK_API_KEY")),
