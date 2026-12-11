@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: 8a11fd5965d73f3f67a196337f45d445
-  docVersion: 10.107.0
+  docChecksum: cef8bc2c5cb569b1440ac86e98cb4ac8
+  docVersion: 10.108.2
   speakeasyVersion: 1.814.2
   generationVersion: 2.970.2
-  releaseVersion: 0.68.0
-  configChecksum: 4663b9968bfe67191ed125346e6e8a5b
+  releaseVersion: 0.69.0
+  configChecksum: 076ab7abcd003d93bfda529a2273189b
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 2caf1204-65d1-486e-9794-12748c6f6833
-  pristine_commit_hash: 89a75612470635dafb3af1522c66645692541010
-  pristine_tree_hash: 49e777a495deddb1da74b3d8b01523d2b0b85009
+  generation_id: 01a82641-665d-4e78-87f7-d5660f0540c1
+  pristine_commit_hash: 18e322605f2ff39dda71c7a77bc12a599bb8671a
+  pristine_tree_hash: 166ce9d96a4e4da438b55b1c964a0d4164545b23
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:02de610c26e1052c59b43f46966e669d41321dfe
-    pristine_git_object: b44f5eba7e0cb3873ed19340c8c9ab04a65cbeb2
+    last_write_checksum: sha1:86416a44e273f71de05408db17c0c8eff6ecf74e
+    pristine_git_object: f31e3f18edc3b38f438ad62d1b63b448af8222e4
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -34157,7 +34157,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Apideck.Webhook.WebhookConsumers.List()`: **Added**\n* `Apideck.Webhook.WebhookConsumers.Create()`: **Added**\n* `Apideck.Webhook.WebhookConsumers.Get()`: **Added**\n* `Apideck.Webhook.WebhookConsumers.Delete()`: **Added**\n* `Apideck.Webhook.Webhooks.List()`:  `response.Data[]` **Changed**\n* `Apideck.Webhook.Webhooks.Create()`: \n  *  `request.CreateWebhookRequest` **Changed**\n  *  `response.Data` **Changed**\n* `Apideck.Webhook.Webhooks.Get()`:  `response.Data` **Changed**\n* `Apideck.Webhook.Webhooks.Update()`: \n  *  `request.UpdateWebhookRequest.ConsumerScope` **Added**\n  *  `response.Data` **Changed**\n  *  `error.status[409]` **Added**\n* `Apideck.Webhook.Webhooks.Delete()`:  `response.Data` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
