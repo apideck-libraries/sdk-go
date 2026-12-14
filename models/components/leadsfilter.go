@@ -2,6 +2,11 @@
 
 package components
 
+import (
+	"github.com/apideck-libraries/sdk-go/internal/utils"
+	"time"
+)
+
 type LeadsFilter struct {
 	// Name of the lead to filter on
 	Name *string `queryParam:"name=name"`
@@ -12,7 +17,19 @@ type LeadsFilter struct {
 	// E-mail of the lead to filter on
 	Email *string `queryParam:"name=email"`
 	// Phone number of the lead to filter on
-	PhoneNumber *string `queryParam:"name=phone_number"`
+	PhoneNumber  *string    `queryParam:"name=phone_number"`
+	UpdatedSince *time.Time `queryParam:"name=updated_since"`
+}
+
+func (l LeadsFilter) MarshalJSON() ([]byte, error) {
+	return utils.MarshalJSON(l, "", false)
+}
+
+func (l *LeadsFilter) UnmarshalJSON(data []byte) error {
+	if err := utils.UnmarshalJSON(data, &l, "", false, nil); err != nil {
+		return err
+	}
+	return nil
 }
 
 func (l *LeadsFilter) GetName() *string {
@@ -48,4 +65,11 @@ func (l *LeadsFilter) GetPhoneNumber() *string {
 		return nil
 	}
 	return l.PhoneNumber
+}
+
+func (l *LeadsFilter) GetUpdatedSince() *time.Time {
+	if l == nil {
+		return nil
+	}
+	return l.UpdatedSince
 }
