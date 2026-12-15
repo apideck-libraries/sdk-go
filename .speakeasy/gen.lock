@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: f204b4cd34746e6110db34c7e46cd02e
-  docVersion: 10.109.1
-  speakeasyVersion: 1.814.3
-  generationVersion: 2.973.1
-  releaseVersion: 0.70.0
-  configChecksum: e95b0a13cf3d8ba5975845a044fa1cac
+  docChecksum: 8fe9955fe521de5cb6625d965247fc06
+  docVersion: 10.109.2
+  speakeasyVersion: 1.814.4
+  generationVersion: 2.973.3
+  releaseVersion: 0.70.1
+  configChecksum: 0f57cbbc22da984fa71b4624a01a92fd
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 9d51f036-d056-4ded-bd3d-8cb598ae2f64
-  pristine_commit_hash: b9b87fcf6fab03a39fcb4a4171fedefb9b226fc2
-  pristine_tree_hash: 39720193607791168e7df5d2bd40b1f185c57798
+  generation_id: 73f6dda7-d638-4173-b138-0dec7f2b2849
+  pristine_commit_hash: dd76d6f7a5bf684e6fb8a25e08ff9c35ce1b4a1b
+  pristine_tree_hash: 60ec647fdeb8a2512a524f57134887a5fca09087
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:fa9592c47b9a2a99587b3163fcaa09920d3b2aee
-    pristine_git_object: 246e0e9be990dc8c024623422bd54a370d4ae234
+    last_write_checksum: sha1:74ae46b4fd5df0f0d884e416e4a8c1d1601c11c9
+    pristine_git_object: 8b90b3aefd7174e18a2378b5294e7daf6d559bb8
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -34157,7 +34157,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Apideck.Crm.Opportunities.List()`: \n  *  `request.Request.Filter` **Changed**\n* `Apideck.Crm.Leads.List()`: \n  *  `request.Request.Filter` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
