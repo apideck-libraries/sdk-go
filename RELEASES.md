@@ -1529,3 +1529,13 @@ Based on:
 - [go v0.70.1] .
 ### Releases
 - [Go v0.70.1] https://github.com/apideck-libraries/sdk-go/releases/tag/v0.70.1 - .
+
+## 2026-12-16 13:34:41
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.4 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [go v0.71.0] .
+### Releases
+- [Go v0.71.0] https://github.com/apideck-libraries/sdk-go/releases/tag/v0.71.0 - .
