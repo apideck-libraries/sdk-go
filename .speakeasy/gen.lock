@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: 8fe9955fe521de5cb6625d965247fc06
-  docVersion: 10.109.2
+  docChecksum: 50fed7b021a02da43a63c26b8e3fcb91
+  docVersion: 10.111.2
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 0.70.1
-  configChecksum: 0f57cbbc22da984fa71b4624a01a92fd
+  releaseVersion: 0.71.0
+  configChecksum: 46baeae297d11fcb92ae0bb2c16d2699
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 73f6dda7-d638-4173-b138-0dec7f2b2849
-  pristine_commit_hash: dd76d6f7a5bf684e6fb8a25e08ff9c35ce1b4a1b
-  pristine_tree_hash: 60ec647fdeb8a2512a524f57134887a5fca09087
+  generation_id: 97744779-3cdf-444f-a021-7efa4c0d6aec
+  pristine_commit_hash: 3fd203bc142fe77eea6c18de9f7b657638399412
+  pristine_tree_hash: c8eb7fbd02955dd1aab1eb74bc7f0d238b21bd31
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:74ae46b4fd5df0f0d884e416e4a8c1d1601c11c9
-    pristine_git_object: 8b90b3aefd7174e18a2378b5294e7daf6d559bb8
+    last_write_checksum: sha1:294780026b8860145476b4b457c51020860a5b59
+    pristine_git_object: 4d26ca55876ae9eafce85fa783bf88c3a393d48a
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -3882,8 +3882,8 @@ trackedFiles:
     pristine_git_object: 6b31483ca3e24fa7a7656982ed689b153f2ac0f4
   docs/models/components/log.md:
     id: e1037d748e03
-    last_write_checksum: sha1:7dee8bae54b213db6e2c38aa75fa876c24eacc3a
-    pristine_git_object: 6091fa089cde763086c6c74c2005520b626ebc7b
+    last_write_checksum: sha1:e4f609c5ffed958eae32d2a2e5ecc231f70bf041
+    pristine_git_object: a2939941b556e661ea8c30b31eb20a3be9f3a806
   docs/models/components/logsfilter.md:
     id: f4e8c53a3dd2
     last_write_checksum: sha1:ece1fa3ee21e859e09f806232bca12540e203ac8
@@ -12966,8 +12966,8 @@ trackedFiles:
     pristine_git_object: 41e3f49f1e0c16423dcb42be15e1d0191fbc026c
   models/components/log.go:
     id: "076958063552"
-    last_write_checksum: sha1:75ad958e32686f4e51bdc30847cc92bdbcc060ac
-    pristine_git_object: 009285bde27fe489e23378248819fc2d40e18cc9
+    last_write_checksum: sha1:1d3cd863a4287f98c635048d8a1ffe655bab8d3c
+    pristine_git_object: 0c50be761ddc2c87795c18ab1fab58c5625e59e2
   models/components/logsfilter.go:
     id: e275072a7768
     last_write_checksum: sha1:f5f947d22a6224208d15eb539ac58a71808ba6f8
@@ -34157,6 +34157,9 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Go SDK Changes:
+  * `Apideck.Vault.Logs.List()`:  `response.Data[].BilledCount` **Added**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
