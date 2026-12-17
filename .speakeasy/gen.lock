@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: 50fed7b021a02da43a63c26b8e3fcb91
-  docVersion: 10.111.2
-  speakeasyVersion: 1.814.4
-  generationVersion: 2.973.3
-  releaseVersion: 0.71.0
-  configChecksum: 46baeae297d11fcb92ae0bb2c16d2699
+  docChecksum: faa36e6cf26acb1e69896f193ce7ab68
+  docVersion: 10.111.8
+  speakeasyVersion: 1.814.6
+  generationVersion: 2.973.6
+  releaseVersion: 0.71.1
+  configChecksum: c614de90267489a534fbb7473be1ec5d
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 97744779-3cdf-444f-a021-7efa4c0d6aec
-  pristine_commit_hash: 3fd203bc142fe77eea6c18de9f7b657638399412
-  pristine_tree_hash: c8eb7fbd02955dd1aab1eb74bc7f0d238b21bd31
+  generation_id: 6dc136f0-e44d-4a57-a9f8-86c41ccc1449
+  pristine_commit_hash: 1ff0c1470e867f4e6ce5a898b3f361e54ae8e127
+  pristine_tree_hash: ba66655e11e02ac3f895b4ed5a65177358be6e55
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:294780026b8860145476b4b457c51020860a5b59
-    pristine_git_object: 4d26ca55876ae9eafce85fa783bf88c3a393d48a
+    last_write_checksum: sha1:33ceca67c1012a80bd6f8e604c693f59f949ce5b
+    pristine_git_object: 85b60b1b8b3be43d8d857fec5c17b45e9abc3dcf
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -34157,9 +34157,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Go SDK Changes:
-  * `Apideck.Vault.Logs.List()`:  `response.Data[].BilledCount` **Added**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
