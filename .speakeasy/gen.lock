@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: d86440dea080c3788eb5af4d85d4e10c
-  docVersion: 10.111.9
-  speakeasyVersion: 1.814.6
-  generationVersion: 2.973.6
-  releaseVersion: 0.71.2
-  configChecksum: 0b968c27b88cfabc3dfd2fc068b040ec
+  docChecksum: 9822b0b4133f9dca461ffee4746d6b94
+  docVersion: 10.111.10
+  speakeasyVersion: 1.814.7
+  generationVersion: 2.973.8
+  releaseVersion: 0.71.3
+  configChecksum: a219c90139118a5902941a502550635e
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: f4504a98-2585-4ce1-90ca-547dd59ec7a6
-  pristine_commit_hash: 6d4de9abdd971c437226890b5868ccf3f930b3c7
-  pristine_tree_hash: a7dc698d4536a0bfd70c1a9fbb045b85b838aa79
+  generation_id: 37d29f04-8389-4fe1-8a91-d8d7ba63a417
+  pristine_commit_hash: 155ad2cf1f66ecdc05cda086dcf19b23cdb46eb7
+  pristine_tree_hash: 2a9cb398d933875b7a7632345f709af9945e726b
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:7b27fb0e1ddd2d84fe2842354a015c981636830e
-    pristine_git_object: 8a1d8e7ec8e2b4aff68839c4c8e5bda7ee039e63
+    last_write_checksum: sha1:195521b1f680fec15791dbbb96c7148647d9e9ed
+    pristine_git_object: 51264b31c20eac0bbbecca3ba7de2495fb629436
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
