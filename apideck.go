@@ -2,7 +2,7 @@
 
 package sdkgo
 
-// Generated from OpenAPI doc version 10.111.10 and generator version 2.973.8
+// Generated from OpenAPI doc version 10.113.0 and generator version 2.973.9
 
 import (
 	"context"
@@ -160,12 +160,12 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *Apideck {
 	sdk := &Apideck{
-		SDKVersion: "0.71.3",
+		SDKVersion: "0.72.0",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 0.71.3 2.973.8 10.111.10 github.com/apideck-libraries/sdk-go",
-			SDKVersion:        "0.71.3",
-			GenVersion:        "2.973.8",
-			OpenAPIDocVersion: "10.111.10",
+			UserAgent:         "speakeasy-sdk/go 0.72.0 2.973.9 10.113.0 github.com/apideck-libraries/sdk-go",
+			SDKVersion:        "0.72.0",
+			GenVersion:        "2.973.9",
+			OpenAPIDocVersion: "10.113.0",
 			Globals:           globals.Globals{},
 			ServerList:        ServerList,
 		},
