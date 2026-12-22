@@ -42,6 +42,8 @@ func (e *BillsFilterStatus) IsExact() bool {
 }
 
 type BillsFilter struct {
+	// Comma-separated list of bill IDs to filter by (e.g. `12345,67890`). An ID that does not match a bill is left out of the response, without an error. Combines with the other filters: a bill must match all of them.
+	Ids *string `queryParam:"name=ids"`
 	// Return records with a row ID greater than or equal to the given value
 	IDSince      *string    `queryParam:"name=id_since"`
 	UpdatedSince *time.Time `queryParam:"name=updated_since"`
@@ -68,6 +70,13 @@ func (b *BillsFilter) UnmarshalJSON(data []byte) error {
 		return err
 	}
 	return nil
+}
+
+func (b *BillsFilter) GetIds() *string {
+	if b == nil {
+		return nil
+	}
+	return b.Ids
 }
 
 func (b *BillsFilter) GetIDSince() *string {

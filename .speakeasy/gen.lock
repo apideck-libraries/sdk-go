@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: 9822b0b4133f9dca461ffee4746d6b94
-  docVersion: 10.111.10
-  speakeasyVersion: 1.814.7
-  generationVersion: 2.973.8
-  releaseVersion: 0.71.3
-  configChecksum: a219c90139118a5902941a502550635e
+  docChecksum: 992951568151010c771f7fee6b2c3c2d
+  docVersion: 10.113.0
+  speakeasyVersion: 1.814.8
+  generationVersion: 2.973.9
+  releaseVersion: 0.72.0
+  configChecksum: 9d095179359d74f923a7188911e705b8
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 37d29f04-8389-4fe1-8a91-d8d7ba63a417
-  pristine_commit_hash: 155ad2cf1f66ecdc05cda086dcf19b23cdb46eb7
-  pristine_tree_hash: 2a9cb398d933875b7a7632345f709af9945e726b
+  generation_id: 79fd5cb6-c88f-4a30-a547-48ac9c8d901f
+  pristine_commit_hash: 2fdbc3bed1cf86d293cd808f717408436443ff75
+  pristine_tree_hash: 0c3c97d6a289740ab02a37f27e72d210535a4865
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:195521b1f680fec15791dbbb96c7148647d9e9ed
-    pristine_git_object: 51264b31c20eac0bbbecca3ba7de2495fb629436
+    last_write_checksum: sha1:a027461d5a92445729fd247f8942f71962e14382
+    pristine_git_object: 79b2f86f845f757b943d2be1b02cd85c3d6aacc9
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -1082,8 +1082,8 @@ trackedFiles:
     pristine_git_object: bacd21c7962dce9d11e94b9573c989dc22034fed
   docs/models/components/billsfilter.md:
     id: d9547573d030
-    last_write_checksum: sha1:5f2047be1787b7878060f6bf0f3806ef2823aa2a
-    pristine_git_object: 7ceffccacab85348f39139f1b947a8a3b51d7188
+    last_write_checksum: sha1:3c442705978a8c08ceb51b25b4333ffb0b11609d
+    pristine_git_object: 566639a9cde88391d26c1a051183d488a241e289
   docs/models/components/billsfilterstatus.md:
     id: 8719d0140b8c
     last_write_checksum: sha1:1e2df405800dc8f9e5055e7d65964f37cb2a543a
@@ -5658,8 +5658,8 @@ trackedFiles:
     pristine_git_object: 5811f865b1d9849e6134edebaede3be47c5ea15c
   docs/models/operations/accountingbillsallrequest.md:
     id: 4015f2a41e15
-    last_write_checksum: sha1:4b71458f631c99067165bc6130d9948f8829091b
-    pristine_git_object: 18ce8a3eb7dbdfbf141fc72af30671a43c498998
+    last_write_checksum: sha1:cbe0b7221f3f0d8e521395d9cc0415b2bfe8ee7d
+    pristine_git_object: f6057cb61efca58a6278390f90d62a4e9134a68b
   docs/models/operations/accountingbillsallresponse.md:
     id: 16db4ce3941b
     last_write_checksum: sha1:ae2eb1c277c8373f8a25dca1779404689f8dfe03
@@ -10974,8 +10974,8 @@ trackedFiles:
     pristine_git_object: afa732a67272c7e8fb7fba7e3c0b153e281a54c9
   models/components/billsfilter.go:
     id: 37a1a34ff242
-    last_write_checksum: sha1:0954daa9de7afdaceeeaf7eb7a8a50dd09cd699d
-    pristine_git_object: 0cce1097cacf9a7dc29c04f42f28bcb742cf1bf0
+    last_write_checksum: sha1:779ba4f5ef9d1f564c9a9e56f8f77c7d4bd4ec2b
+    pristine_git_object: 782749e3892f51ba0168bea8bf883f8b0fc66c34
   models/components/billssort.go:
     id: 2dcd9ec66b86
     last_write_checksum: sha1:01cdc37b111ff21b2ed077d2892728d24cba4d52
@@ -15771,7 +15771,7 @@ examples:
         query:
           raw: false
           limit: 20
-          filter: {"id_since": "1", "updated_since": "2020-09-30T07:43:32.000Z", "bill_number": "10001", "reference": "PO-9711", "billed_since": "2020-09-30", "due_since": "2020-09-30", "status": "paid"}
+          filter: {"ids": "12345,67890", "id_since": "1", "updated_since": "2020-09-30T07:43:32.000Z", "bill_number": "10001", "reference": "PO-9711", "billed_since": "2020-09-30", "due_since": "2020-09-30", "status": "paid"}
           sort: {"by": "updated_at", "direction": "desc"}
           pass_through: {"search": "San Francisco"}
           fields: "id,updated_at"
@@ -34157,6 +34157,7 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: "## Go SDK Changes:\n* `Apideck.Accounting.Bills.List()`: \n  *  `request.Request.Filter` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
