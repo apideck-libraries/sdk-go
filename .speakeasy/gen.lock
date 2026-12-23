@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: 992951568151010c771f7fee6b2c3c2d
-  docVersion: 10.113.0
+  docChecksum: ba78d9a7fd604b73e1a3c762a46cd4ff
+  docVersion: 10.113.4
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.72.0
-  configChecksum: 9d095179359d74f923a7188911e705b8
+  releaseVersion: 0.72.1
+  configChecksum: 462f5d1d30c76d8c962f0a86b553bf22
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: 79fd5cb6-c88f-4a30-a547-48ac9c8d901f
-  pristine_commit_hash: 2fdbc3bed1cf86d293cd808f717408436443ff75
-  pristine_tree_hash: 0c3c97d6a289740ab02a37f27e72d210535a4865
+  generation_id: 39953149-cd0f-48d8-a6cd-379663e6f2d5
+  pristine_commit_hash: 62999277c431cb1b921d26ff16448cdab39f4e4a
+  pristine_tree_hash: ba9092cff528abadaf104bbbdfa5d21c926e4783
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:a027461d5a92445729fd247f8942f71962e14382
-    pristine_git_object: 79b2f86f845f757b943d2be1b02cd85c3d6aacc9
+    last_write_checksum: sha1:e618cc79bed67c0dcfd04d3b2783191b7e4c3059
+    pristine_git_object: e7aac377ae76cf339639512eb699d83747aa7cdf
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -34157,7 +34157,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Apideck.Accounting.Bills.List()`: \n  *  `request.Request.Filter` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
