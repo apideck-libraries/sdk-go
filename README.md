@@ -241,6 +241,13 @@ func main() {
 * [Delete](docs/sdks/billcreditnotes/README.md#delete) - Delete Bill Credit Note
 * [CreateBatch](docs/sdks/billcreditnotes/README.md#createbatch) - Create Bill Credit Notes in batch
 
+### [Accounting.BillPaymentRuns](docs/sdks/billpaymentruns/README.md)
+
+* [List](docs/sdks/billpaymentruns/README.md#list) - List Bill Payment Runs
+* [Create](docs/sdks/billpaymentruns/README.md#create) - Create Bill Payment Run
+* [Get](docs/sdks/billpaymentruns/README.md#get) - Get Bill Payment Run
+* [Delete](docs/sdks/billpaymentruns/README.md#delete) - Delete Bill Payment Run
+
 ### [Accounting.BillPayments](docs/sdks/billpayments/README.md)
 
 * [List](docs/sdks/billpayments/README.md#list) - List Bill Payments
