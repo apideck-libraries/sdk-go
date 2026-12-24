@@ -38,6 +38,7 @@ type Accounting struct {
 	TrialBalance              *TrialBalance
 	TrackingCategories        *TrackingCategories
 	BillPayments              *BillPayments
+	BillPaymentRuns           *BillPaymentRuns
 	Expenses                  *Expenses
 	AgedCreditors             *AgedCreditors
 	AgedDebtors               *AgedDebtors
@@ -93,6 +94,7 @@ func newAccounting(rootSDK *Apideck, sdkConfig config.SDKConfiguration, hooks *h
 		TrialBalance:              newTrialBalance(rootSDK, sdkConfig, hooks),
 		TrackingCategories:        newTrackingCategories(rootSDK, sdkConfig, hooks),
 		BillPayments:              newBillPayments(rootSDK, sdkConfig, hooks),
+		BillPaymentRuns:           newBillPaymentRuns(rootSDK, sdkConfig, hooks),
 		Expenses:                  newExpenses(rootSDK, sdkConfig, hooks),
 		AgedCreditors:             newAgedCreditors(rootSDK, sdkConfig, hooks),
 		AgedDebtors:               newAgedDebtors(rootSDK, sdkConfig, hooks),
