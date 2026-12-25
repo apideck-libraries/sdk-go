@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: a6dcebe4-2c17-41e4-82d6-4019bcec33d5
 management:
-  docChecksum: a1fc08deb91fb8d25e45a00a7367ba7f
-  docVersion: 10.115.0
+  docChecksum: 87b0b035675f134613a5fb825bbeda7c
+  docVersion: 10.115.1
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.73.0
-  configChecksum: f50ec487bc054395f429b052d0f2f321
+  releaseVersion: 0.73.1
+  configChecksum: 083af959b479926135492dd9a44e3110
   repoURL: https://github.com/apideck-libraries/sdk-go.git
   installationURL: https://github.com/apideck-libraries/sdk-go
 persistentEdits:
-  generation_id: ccffea9c-f413-41ca-aafe-6358b415f3ba
-  pristine_commit_hash: ec5637f9dae4d00b82e3239c71dc3c5e181c67b1
-  pristine_tree_hash: 1d36d8c255d56083433b12e7fa3141e74aa10c8c
+  generation_id: 846da580-ecba-4903-b73e-054d8a9b4e71
+  pristine_commit_hash: 11fc83b00c74dcbcf594a7d58c47d54264439b7d
+  pristine_tree_hash: 42a4157adb85ba96796b757a847cf06e7c0de47b
 features:
   go:
     acceptHeaders: 2.81.2
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: c8a7789214496a3e119e9016b92c1d1673848dcd
   apideck.go:
     id: 6038e194b5d6
-    last_write_checksum: sha1:6706f5dfa8898655236729b11b2379c9451a977a
-    pristine_git_object: 3ed883a81ca17df4a644275f853ae3b103351ae8
+    last_write_checksum: sha1:2b71d8e19cd30f573fd023603a265a332eb07133
+    pristine_git_object: 715b0f5389baf68a30d5c86993dc87859dba7622
   apideckcompanies.go:
     id: db9db2359d33
     last_write_checksum: sha1:8983663485b56992d031ce959db7ee182a9a2f56
@@ -34415,12 +34415,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Go SDK Changes:
-  * `Apideck.Accounting.BillPaymentRuns.List()`: **Added**
-  * `Apideck.Accounting.BillPaymentRuns.Create()`: **Added**
-  * `Apideck.Accounting.BillPaymentRuns.Get()`: **Added**
-  * `Apideck.Accounting.BillPaymentRuns.Delete()`: **Added**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
