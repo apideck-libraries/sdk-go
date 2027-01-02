@@ -42,6 +42,8 @@ type ProfitAndLossFilter struct {
 	EndDate *string `queryParam:"name=end_date"`
 	// Filter by location id
 	LocationID *string `queryParam:"name=location_id"`
+	// Filter by department id
+	DepartmentID *string `queryParam:"name=department_id"`
 	// The accounting method used for the report: cash or accrual.
 	AccountingMethod *ProfitAndLossFilterAccountingMethod `queryParam:"name=accounting_method"`
 }
@@ -72,6 +74,13 @@ func (p *ProfitAndLossFilter) GetLocationID() *string {
 		return nil
 	}
 	return p.LocationID
+}
+
+func (p *ProfitAndLossFilter) GetDepartmentID() *string {
+	if p == nil {
+		return nil
+	}
+	return p.DepartmentID
 }
 
 func (p *ProfitAndLossFilter) GetAccountingMethod() *ProfitAndLossFilterAccountingMethod {
